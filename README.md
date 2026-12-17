@@ -1,6 +1,6 @@
 # RentNest – Online Rental Booking Platform
 
-A local full-stack rental booking project built with **React + Vite**, **Python Flask**, **MySQL**, and **Razorpay**. The Flask backend follows the `ecom037` pattern: route handlers are declared with `@app.route()`, MySQL is accessed from Flask, and login state is stored in Flask server-side sessions.
+A local full-stack rental booking project built with **React + Vite**, **Python Flask**, **MySQL**, and **Razorpay**. route handlers are declared with `@app.route()`, MySQL is accessed from Flask, and login state is stored in Flask server-side sessions.
 
 ## What is included
 
